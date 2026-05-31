@@ -44,7 +44,7 @@ st.markdown("""
 
 # Load data
 df = pd.read_csv("california.csv")
-model = joblib.load(open("model.pkl", "rb"))
+model = joblib.load("model.pkl")
 
 # Prepare data for evaluation
 X = df.drop("Price", axis=1)
